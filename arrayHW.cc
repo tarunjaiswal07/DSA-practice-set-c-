@@ -19,7 +19,7 @@ void printarray(int arr[], int size)
 
 int main()
 {
-    cout << "Enter size of array: ";
+    cout << "change : ";
     int size;
     cin >> size;
 
